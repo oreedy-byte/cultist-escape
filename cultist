@@ -1,0 +1,71 @@
+def mailbox():
+    print("There is a mailbox in front of you.")
+    print("say open to open say no to not open")
+    action = input("> ")
+    if not 'open' in action:
+        print("THE MAILBOX EXPLODED ... you died. RESTART")
+        mailbox()
+
+def letter():
+    print("You find a letter inside the mailbox.")
+    print("say read to read say no to not")
+    action = input("> ")
+    if not 'read' in action:
+        print("YOU GET KIDNAPPED... you died... RESTART")
+        letter()
+
+def read_letter():
+    print("The letter invites you to a meeting")
+    print("say attend to go and say ignore to not")
+    action = input("> ")
+    if 'attend' in action or 'go' in action:
+        go_to_meeting()
+    elif 'ignore' in action or 'decline' in action:
+        stay_home()
+
+        print("you stayed at home, ate icecream, watched a movie but then there was a knock on your door")
+        print("there was a cultist leader with a mask on , he wondered why you didnt go")
+        print("he then said you shouldve went")
+        print("HE KILLED YOU... you died... RESTART")
+        read_letter()
+        
+def stay_home():
+    pass
+
+
+def go_to_meeting():
+    print("you go to the meeting, you were suddenly starving..... you go to the food table to find a range of foods , what to you pick")
+    print(".....")   
+    print("do you want.....")
+    print("eyeball kebab...")
+    print("spider pie......")
+    print("fishcake........")
+    print("what do you want to eat?")
+    action = input("<")
+    if "eyball kebab" in action:
+        print("you ate it... it tasted like sweets... yumm!!!!")
+        meet_the_king()
+        
+    elif "spider pie" in action: 
+        print("you ate it... the spiders didnt taste good.... you lost half your health")
+        meet_the_king()
+
+    elif "fishcake" in action: 
+        print("you ate it... you turned into a fish... yo cant breath in land... you died... RESTART")
+
+def meet_the_king():
+    print("you see the king in front of you...")
+    print("he gestured for you to come forward...")
+    print("say yes to go forward say no to go backward")
+    action = input("<")
+    if "yes" in action:
+        print("he takes a swing at your head with his mallice")
+        print("QUICK, SAY DODGE123 TO SURVIVE")
+    
+
+mailbox()
+letter()
+read_letter()
+go_to_meeting()
+meet_the_king()
+
